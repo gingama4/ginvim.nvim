@@ -1,0 +1,2 @@
+# ginvim.nvim
+Neovim config
