@@ -1,5 +1,3 @@
-# ginvim.nvim
-
 <div align="center">
   <h1>ginvim.nvim</h1>
   <p>A packaged personal Neovim configuration.</p>
