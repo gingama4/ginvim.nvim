@@ -18,13 +18,10 @@ function M.setup(config)
 
     local defaults = {
       lua = { "stylua" },
-      php = { "pint" },
-      blade = { "blade-formatter" },
       go = { lsp_format = "prefer" },
       javascript = javascript_formatter,
       typescript = javascript_formatter,
       tsx = javascript_formatter,
-      astro = javascript_formatter,
       markdown = { "prettier" },
     }
     local formatters = vim.tbl_deep_extend("force", defaults, config.format.formatters_by_ft)
